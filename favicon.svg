@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141e27" />
+      <stop offset="100%" stop-color="#0b1117" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#2c8c72" stroke-opacity="0.55" stroke-width="2" />
+  <text
+    x="31"
+    y="42"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="28"
+    font-weight="600"
+    letter-spacing="-0.8"
+    fill="#f4f1e8"
+  >MB</text>
+  <circle cx="51" cy="14" r="3.6" fill="#34d399" />
+</svg>
