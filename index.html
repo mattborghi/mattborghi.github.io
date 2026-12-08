@@ -1,73 +1,409 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <link rel="shortcut icon" href="/molecule.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Matias Borghi - Physicist, Software Engineer & Physical AI</title>
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+      name="description"
+      content="Personal website of Matias Borghi: Physicist and Software Engineer building web platforms, Physical AI, robotics, and wildlife conservation technology from Buenos Aires."
     />
-    <meta name="theme-color" content="#000000" />
-    <!-- Tag verification for Google Search Console -->
     <meta
       name="google-site-verification"
       content="Jsf_LGeuJxL5U0cHe9kZCB_LAeoSWeBn_VF_2JvXvB8"
     />
-    <!--
-      manifest.json provides metadata used when your web app is added to the
-      homescreen on Android. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="/manifest.json" />
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
-
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>Matias Borghi - Personal Home Page</title>
-    <meta
-      name="description"
-      content="This is my personal Home Page hosted in Github Pages where you could find my CV, portfolios and blogs."
+    <link rel="shortcut icon" href="/molecule.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/default.css" />
-    <link rel="stylesheet" href="/css/layout.css" />
-    <link rel="stylesheet" href="/css/media-queries.css" />
-    <link rel="stylesheet" href="/css/magnific-popup.css" />
-
-    <script src="/js/modernizr.js"></script>
-
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=UA-175899844-1"
-    ></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag("js", new Date());
-
-      gtag("config", "UA-175899844-1");
-    </script>
-    <script type="module" crossorigin src="/assets/index-2WRM_xvD.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-mvqer1iO.css">
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <noscript> You need to enable JavaScript to run this app. </noscript>
-    <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
+    <div id="stage-loader" aria-hidden="true">
+      <div class="loader-mark">Matias Borghi</div>
+    </div>
 
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
+    <!-- Bar-free corner header: hidden at p = 0, revealed cleanly on scroll -->
+    <header id="corner-header" class="corner-header" inert>
+      <a href="#top" id="wordmark-btn" class="wordmark">Matias Borghi</a>
+      <div class="header-actions">
+        <button type="button" class="action-btn action-btn--ghost" data-open-dialog="projects-dialog">
+          Projects
+        </button>
+        <button type="button" class="action-btn action-btn--solid" data-open-dialog="about-dialog">
+          About &amp; CV
+        </button>
+      </div>
+    </header>
 
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
+    <!-- Fixed 16:9 2.5D Parallax Stage -->
+    <main id="stage" class="stage" aria-label="Matias Borghi interactive portfolio">
+      <!-- SCENE 1: Opening Cover (Z-sandwiched monumental title) -->
+      <section class="scene" data-scene="0" aria-label="Opening cover">
+        <div class="frame-16x9">
+          <img
+            class="layer z-scene"
+            src="assets/layers/s1-scene-3840.webp"
+            alt="Twilight over the Argentine Atlantic coast"
+            data-boot="1"
+          />
+          <div class="cover-title-wrap" aria-hidden="false">
+            <h1 class="cover-title">MATIAS BORGHI</h1>
+            <p class="cover-sub">Physicist &amp; Software Engineer in Buenos Aires</p>
+          </div>
+          <img
+            class="layer z-mid"
+            src="assets/layers/s1-mid-3840.webp"
+            alt=""
+            aria-hidden="true"
+            data-boot="1"
+          />
+          <img
+            class="layer z-near"
+            src="assets/layers/s1-near-3840.webp"
+            alt=""
+            aria-hidden="true"
+            data-boot="1"
+          />
+        </div>
+      </section>
+
+      <!-- SCENE 2: ArenaBot (Playa de Necochea coastal robotics) -->
+      <section class="scene" data-scene="1" aria-label="ArenaBot coastal robotics">
+        <div class="frame-16x9">
+          <img
+            class="layer z-scene"
+            src="assets/layers/s2-scene-3840.webp"
+            alt="Golden hour shoreline at Playa de Necochea, Argentina"
+          />
+          <img
+            class="layer z-mid"
+            src="assets/layers/s2-mid-3840.webp"
+            alt="ArenaBot autonomous beach-cleaning spot-sifter rover"
+          />
+          <img
+            class="layer z-near"
+            src="assets/layers/s2-near-3840.webp"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+        <div class="copy-pocket copy-pocket--top-left copy-pocket--dark-ink">
+          <h2>Cleaning coastlines without disturbing them</h2>
+          <p>
+            ArenaBot is an open-source spot-sifting rover designed for Argentine beaches: it scoops cigarette butts and microplastics, alerts crews to bulky debris, and leaves shells and wildlife untouched.
+          </p>
+          <div class="copy-actions">
+            <a
+              class="inline-cta inline-cta--dark"
+              href="https://github.com/mattborghi/arena-bot"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View on GitHub
+            </a>
+            <button type="button" class="inline-cta inline-cta--dark-ghost" data-open-dialog="projects-dialog">
+              All Projects
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 3: Wildlife Physical AI (Misiones corridor) -->
+      <section class="scene" data-scene="2" aria-label="Wildlife Physical AI">
+        <div class="frame-16x9">
+          <img
+            class="layer z-scene"
+            src="assets/layers/s3-scene-3840.webp"
+            alt="Blue hour highway curving through Misiones subtropical rainforest"
+          />
+          <img
+            class="layer z-mid s3-yaguarete"
+            src="assets/layers/s3-mid-3840.webp"
+            alt="Wild yaguarete stepping onto the Misiones highway shoulder at dusk"
+          />
+          <img
+            class="layer z-near s3-foliage"
+            src="assets/layers/s1-near-3840.webp"
+            alt=""
+            aria-hidden="true"
+          />
+        </div>
+        <div class="copy-pocket copy-pocket--top-right copy-pocket--light-ink">
+          <h2>Edge AI for wild highway crossings</h2>
+          <p>
+            Wildlife Physical AI pairs solar roadside sensing with LoRa amber warning beacons to cut roadkill along Argentine corridors, from Necochea testbeds to Misiones jaguar habitat.
+          </p>
+          <div class="copy-actions">
+            <a class="inline-cta inline-cta--light" href="/myblog/projects/wildlife-physical-ai">
+              Read Architecture
+            </a>
+            <button type="button" class="inline-cta inline-cta--light-ghost" data-open-dialog="projects-dialog">
+              Explore R&amp;D
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 4: Robotics & Physical AI Lab -->
+      <section class="scene" data-scene="3" aria-label="Robotics and Physical AI Lab">
+        <div class="frame-16x9">
+          <img
+            class="layer z-scene"
+            src="assets/layers/s4-scene-3840.webp"
+            alt="Modern concrete robotics studio with humanoid robot silhouette"
+          />
+          <img
+            class="layer z-mid"
+            src="assets/layers/s4-mid-3840.webp"
+            alt="6-DOF tabletop robotic manipulation arm"
+          />
+        </div>
+        <div class="copy-pocket copy-pocket--top-left copy-pocket--light-ink">
+          <h2>Local models, simulated humanoids, real control</h2>
+          <p>
+            From compound local-SLM manipulation agents and browser-based Unitree G1 racket physics to Isaac GR00T workflows and classical SLAM, I build tools that bridge simulation and the physical world.
+          </p>
+          <div class="copy-actions">
+            <button type="button" class="inline-cta inline-cta--light" data-open-dialog="projects-dialog">
+              Browse 6 Projects
+            </button>
+            <a class="inline-cta inline-cta--light-ghost" href="/myblog/projects">
+              Full Writeups
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 5: Finale - Engineering, CV & Connect -->
+      <section class="scene" data-scene="4" aria-label="Engineering background and contact">
+        <div class="frame-16x9">
+          <img
+            class="layer z-scene"
+            src="assets/layers/s5-scene-3840.webp"
+            alt="Night sky over the Rio de la Plata in Buenos Aires"
+          />
+          <img
+            class="layer z-mid"
+            src="assets/layers/s5-mid-3840.webp"
+            alt="Walnut desk with open field notebook and violin scroll"
+          />
+        </div>
+        <div class="copy-pocket copy-pocket--center copy-pocket--light-ink">
+          <h2>Physics roots, production software craft</h2>
+          <p>
+            Software Engineer at Ekumen Labs supporting Google's Sensors AI group (bridging Platforms &amp; Devices with Google DeepMind). Off the clock: robotics, wildlife conservation, violin, cycling, and writing.
+          </p>
+          <div class="finale-actions">
+            <button type="button" class="inline-cta inline-cta--light" data-open-dialog="about-dialog">
+              About &amp; CV
+            </button>
+            <button type="button" class="inline-cta inline-cta--light-ghost" data-open-dialog="projects-dialog">
+              Projects
+            </button>
+            <a class="inline-cta inline-cta--light-ghost" href="/myblog/">
+              Blog
+            </a>
+          </div>
+          <div class="finale-links">
+            <a href="https://github.com/mattborghi" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/borghimatias/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="mailto:borghi.matias@gmail.com">Write me an email</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Scroll height track -->
+    <div id="top" class="scroll-track" aria-hidden="true"></div>
+
+    <!-- Native Dialog: Projects -->
+    <dialog id="projects-dialog" class="modal">
+      <div class="modal-inner">
+        <div class="modal-head">
+          <div>
+            <h2>Recent Projects</h2>
+            <p class="modal-sub">Physical AI, conservation robotics, simulation, and local compound agents.</p>
+          </div>
+          <button type="button" class="modal-close" data-close-dialog aria-label="Close projects dialog">
+            Close
+          </button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-item">
+            <img src="assets/projects/arenabot.jpg" alt="ArenaBot beach-cleaning rover concept" loading="lazy" />
+            <div class="project-body">
+              <h3>ArenaBot</h3>
+              <p>Open-source $700-$1,200 autonomous beach-cleaning spot-sifter using YOLO11 3-class triage for Argentine coastal municipalities.</p>
+              <div class="tag-row"><span>Python</span><span>YOLO11</span><span>ROS 2</span><span>Sim-First</span></div>
+              <div class="project-links">
+                <a href="https://github.com/mattborghi/arena-bot" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="/myblog/projects/arena-bot">Read details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <img src="assets/projects/wildlife-corridor.jpg" alt="Misiones wildlife corridor solar warning beacon" loading="lazy" />
+            <div class="project-body">
+              <h3>Wildlife Physical AI</h3>
+              <p>Solar-powered roadside wildlife detection and LoRa LED driver-warning architecture targeting Necochea and Misiones jaguar corridors.</p>
+              <div class="tag-row"><span>Edge AI</span><span>Thermal / NoIR</span><span>LoRa</span><span>Solar</span></div>
+              <div class="project-links">
+                <a href="/myblog/projects/wildlife-physical-ai">Read details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <img src="assets/projects/fmp-padel.png" alt="FMP Racket Arena 3D Padel gameplay" loading="lazy" />
+            <div class="project-body">
+              <h3>FMP Racket Arena</h3>
+              <p>Browser-based 3D Tennis &amp; Padel-Lite against a physics-simulated Unitree G1 running ETH Zurich's 50 Hz FMP RL policy.</p>
+              <div class="tag-row"><span>Three.js</span><span>MuJoCo WASM</span><span>Unitree G1</span><span>RL</span></div>
+              <div class="project-links">
+                <a href="https://github.com/mattborghi/fmp-racket-game" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="/myblog/projects/fmp-racket-game">Read details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <img src="assets/projects/robotics-slam.png" alt="2D EKF-SLAM simulation plot" loading="lazy" />
+            <div class="project-body">
+              <h3>Robotics Spectrum Lab</h3>
+              <p>Hands-on robotics lab spanning PID, IK, MPC, EKF-SLAM, and RRT* in lightweight 2D to imitation learning, PPO, and world models.</p>
+              <div class="tag-row"><span>Python</span><span>NumPy</span><span>PyTorch</span><span>MuJoCo</span></div>
+              <div class="project-links">
+                <a href="/myblog/projects/robotics-spectrum-lab">Read details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <div class="project-thumb-text">Compound AI</div>
+            <div class="project-body">
+              <h3>Compound Robotics Agent</h3>
+              <p>Tabletop robotic manipulation agent combining a fast router, local SLMs (qwen2.5:7b), deterministic safety validators, and offline LoRA distillation.</p>
+              <div class="tag-row"><span>Python</span><span>Ollama</span><span>LoRA</span><span>JSON Schema</span></div>
+              <div class="project-links">
+                <a href="https://github.com/mattborghi/compound-robotics-agent" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="/myblog/projects/compound-robotics-agent">Read details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-item">
+            <div class="project-thumb-text">Isaac GR00T</div>
+            <div class="project-body">
+              <h3>NVIDIA Isaac GR00T E2E Workflow</h3>
+              <p>End-to-end humanoid development workspace and reusable troubleshooting agent skills for NVIDIA Isaac Sim, GR00T, and Unitree G1.</p>
+              <div class="tag-row"><span>Isaac Sim</span><span>GR00T</span><span>Unitree G1</span><span>Agent Skills</span></div>
+              <div class="project-links">
+                <a href="/myblog/projects/gr00t-e2e-workflow">Read details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Native Dialog: About & CV -->
+    <dialog id="about-dialog" class="modal">
+      <div class="modal-inner modal-inner--narrow">
+        <div class="modal-head">
+          <div class="about-head-row">
+            <img src="assets/me.jpeg" alt="Matias Borghi" class="avatar" />
+            <div>
+              <h2>Matias Borghi</h2>
+              <p class="modal-sub">Physicist &amp; Software Engineer · Buenos Aires, Argentina</p>
+            </div>
+          </div>
+          <button type="button" class="modal-close" data-close-dialog aria-label="Close about dialog">
+            Close
+          </button>
+        </div>
+
+        <div class="cv-section">
+          <p class="cv-intro">
+            I'm a Physicist (UNLP) and Software Engineer at Ekumen Labs supporting Google teams. My work sits at the intersection of full-stack web engineering, 3D visualization, and applied AI. Outside work, I prototype open-source robotics and wildlife conservation systems, play the violin, cycle, and travel.
+          </p>
+        </div>
+
+        <div class="cv-section">
+          <h3>Experience</h3>
+          <div class="cv-item">
+            <div class="cv-row">
+              <strong>Software Engineer, Sensors AI (Platforms &amp; Devices / Google DeepMind)</strong>
+              <span>2026 Q4 - Present</span>
+            </div>
+            <p class="cv-org">Ekumen Labs (Supporting Google)</p>
+            <p>Working on Sensors AI initiatives connecting Google Platforms &amp; Devices with Google DeepMind.</p>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-row">
+              <strong>Software Engineer, Multimodal Health &amp; Fitness Data Tooling</strong>
+              <span>2024 Q4 - 2026 Q3</span>
+            </div>
+            <p class="cv-org">Ekumen Labs (Supporting Google)</p>
+            <p>Built custom HTML visualizations, simultaneous video/audio grid layouts, and TypeScript proto migrations to accelerate multimodal data evaluation (Angular, TypeScript, Java, Python).</p>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-row">
+              <strong>Software Engineer, AI Fitness Coaching Platform</strong>
+              <span>2023 Q2 - 2023 Q4</span>
+            </div>
+            <p class="cv-org">Ekumen Labs (Supporting Google)</p>
+            <p>Migrated Angular architecture to production, shipped user video upload pipelines, and built ML movement-assessment analysis utilities (Angular, TypeScript, Firebase, FastAPI).</p>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-row">
+              <strong>Software Engineer, Video Dubbing &amp; Prosody Interfaces</strong>
+              <span>2022 Q1 - 2023 Q1</span>
+            </div>
+            <p class="cv-org">Ekumen Labs (Supporting Google)</p>
+            <p>Developed prosody tuning controls for synthetic speech, authored technical specifications, and stabilized the React/Redux-Observable web app.</p>
+          </div>
+
+          <div class="cv-item">
+            <div class="cv-row">
+              <strong>Web Software Developer &amp; Technical Interviewer</strong>
+              <span>2022 Q1 - Present</span>
+            </div>
+            <p class="cv-org">Ekumen Labs (Internal)</p>
+            <p>Led web engineering interviews, competency assessments, and an internal Three.js 3D web workshop.</p>
+          </div>
+        </div>
+
+        <div class="cv-section">
+          <h3>Education &amp; Research</h3>
+          <div class="cv-item">
+            <div class="cv-row">
+              <strong>Lic. en Fisica (MSc. equivalent)</strong>
+              <span>2010 - 2017</span>
+            </div>
+            <p class="cv-org">National University of La Plata (UNLP)</p>
+            <p>Thesis on phase transitions in Ising-type models (IFLYSIB); Teaching Assistant in Classical Mechanics and Electromagnetism; Radio Astronomy cosmic-ray simulation collaborator at IAR.</p>
+          </div>
+        </div>
+
+        <div class="cv-footer">
+          <a href="/myblog/about">Full About &amp; CV Page</a>
+          <a href="/myblog/">Blog</a>
+          <a href="https://github.com/mattborghi" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/borghimatias/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:borghi.matias@gmail.com">Write me an email</a>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="app.js" defer></script>
   </body>
 </html>
